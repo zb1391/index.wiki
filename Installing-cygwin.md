@@ -60,5 +60,5 @@ In order to run the programs we are writing, we must add to our PATH the locatio
 6. You are going to have to the path to the cygwin/bin directory to the variable value field
     * Assuming you followed all of the steps above the same, you should have a cygwin folder in your root C: directory. (mine was called cygwin64)
     * Before adding the path, add a semicolon as the last character to the current path (unless the last character already is one)
-    * Add the path cygwin64/bin to the end
+    * Add the path C:\cygwin64\bin to the end of that value
     * Click ok
