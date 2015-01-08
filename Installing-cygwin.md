@@ -48,3 +48,16 @@ you can access your Documents folder with
 ```
 cd /cygdrive/c/Users/USERNAME/Documents
 ```
+
+# Adding to your PATH
+In order to run the programs we are writing, we must add to our PATH the location of all of the cygwin libraries. 
+1. Click the start button -> Right click on Computer -> Click Properties
+2. Click on Advanced System Settings on the left tab
+3. Click the Environment Variables Button near the bottom
+4. In the second box, labelled System Variables, scroll down to Path
+5. When Path is highlighted in blue click the edit button
+6. You are going to have to the path to the cygwin/bin directory to the variable value field
+    * Assuming you followed all of the steps above the same, you should have a cygwin folder in your root C: directory. (mine was called cygwin64)
+    * Before adding the path, add a semicolon as the last character to the current path (unless the last character already is one)
+    * Add the path cygwin64/bin to the end
+    * Click ok
