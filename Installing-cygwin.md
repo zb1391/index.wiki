@@ -51,6 +51,7 @@ cd /cygdrive/c/Users/USERNAME/Documents
 
 # Adding to your PATH
 In order to run the programs we are writing, we must add to our PATH the location of all of the cygwin libraries. 
+
 1. Click the start button -> Right click on Computer -> Click Properties
 2. Click on Advanced System Settings on the left tab
 3. Click the Environment Variables Button near the bottom
