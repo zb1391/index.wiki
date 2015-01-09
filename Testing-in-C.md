@@ -8,7 +8,7 @@ http://check.sourceforge.net/doc/check_html/check_3.html
 ## WHY WRITE TESTS?
 
 We are writing tests to confirm our code does exactly what we want it to do.
-It also helps us stay focused on the tast at hand. We are going to try our best to follow the Red Green Refactor Paradigm.
+It also helps us stay focused on the task at hand. We are going to try our best to follow the Red Green Refactor Paradigm.
 * RED      - write a test before you start coding. The test should fail
 * GREEN    - write code to make the specific test pass. 
 * REFACTOR - improve upon what you wrote to simplify, make more readable, provide abstractions that can be used for future code.
