@@ -26,9 +26,6 @@ $ cd /cygdrive/c/Users/USERNAME/Documents
 First create a directory to hold all of the tests
 ```
 $ mkdir my_tests
-```
-
-```
 $ cd my_tests
 $ touch my_test1.c #touch just creates a file
 ```
