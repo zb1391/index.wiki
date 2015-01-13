@@ -64,3 +64,14 @@ In order to run the programs we are writing, we must add to our PATH the locatio
     * Before adding the path, add a semicolon as the last character to the current path (unless the last character already is one)
     * Add the path C:\cygwin64\bin to the end of that value
     * Click ok
+
+# Cloning the repo
+In cygwin - run the following lines
+```bash
+$ cd /cygdrive/c/Users/USERNAME/Documents
+$ git clone https://github.com/zb1391/index.git
+$ cd index
+$ git checkout develop
+$ git pull
+```
+You will then have an up to date version of the code
