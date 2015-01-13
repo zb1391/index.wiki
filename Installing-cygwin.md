@@ -30,6 +30,7 @@ This process takes a little bit of time to download and install.
     * Search for yaml -> choose both items in the Libs directory
     * Search for make -> it is in the Dev dropdown
     * search for m4 -> it is in the Interpreters dropdown
+    * search for git -> the first one in Devel
 4. Click Next and it should install everything for you.
 5. Now you can launch cygwin!
 
