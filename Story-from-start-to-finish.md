@@ -155,6 +155,7 @@ char *getQuestion(stateType state)
 ```
 Run make will remove the errors
 ```
+$ make
 $ ./statemanager_test_exec
 Running suite(s): My First Test
 0%: Checks: 1, Failures: 0, Errors: 1
